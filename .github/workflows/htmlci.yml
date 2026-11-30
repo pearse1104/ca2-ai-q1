@@ -1,4 +1,4 @@
-name: devops ca2 CI/CD Pipeline
+name: devops ca2 html CI Pipeline
 
 on:
   push:
